@@ -1,5 +1,9 @@
 # Skyflip Quarry
 
+[![make.fun · make-minecraft-01](https://make.fun/badge/make-minecraft-01.svg)](https://make.fun/bounty/make-minecraft-01?utm_source=github&utm_medium=readme&utm_campaign=make-minecraft-01)
+[![rank](https://make.fun/badge/make-minecraft-01/Springmoon-source/make-minecraft-01/rank.svg)](https://make.fun/bounty/make-minecraft-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=make-minecraft-01)
+[![reward](https://make.fun/badge/make-minecraft-01/Springmoon-source/make-minecraft-01/reward.svg)](https://make.fun/bounty/make-minecraft-01?utm_source=github&utm_medium=readme&utm_campaign=make-minecraft-01)
+
 Skyflip Quarry is a 2D side-view voxel sandbox drawn entirely in canvas JavaScript, with no libraries and no
 network requests. Dig a procedurally generated quarry, build with what you mine, and press **G** to flip
 gravity so you fall upward onto the underside of a floating sky-isle, where the other half of the six
@@ -9,6 +13,7 @@ star-gems are waiting. Gather all six before the six-minute sun sets.
 - **Repo:** make-minecraft-01
 - **Run:** `node serve.ts` then open http://localhost:8080
 - **Referral code:** p4drgggs
+- **Bounty:** [make.fun/bounty/make-minecraft-01](https://make.fun/bounty/make-minecraft-01)
 
 ## How to play
 
