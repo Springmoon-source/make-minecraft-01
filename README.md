@@ -1,0 +1,45 @@
+# Skyflip Quarry
+
+Skyflip Quarry is a 2D side-view voxel sandbox drawn entirely in canvas JavaScript, with no libraries and no
+network requests. Dig a procedurally generated quarry, build with what you mine, and press **G** to flip
+gravity so you fall upward onto the underside of a floating sky-isle, where the other half of the six
+star-gems are waiting. Gather all six before the six-minute sun sets.
+
+- **Owner:** Springmoon-source
+- **Repo:** make-minecraft-01
+- **Run:** `node serve.ts` then open http://localhost:8080
+- **Referral code:** p4drgggs
+
+## How to play
+
+| Input | Action |
+| --- | --- |
+| A / D or ← → | Walk |
+| W / ↑ / Space | Jump |
+| Left click | Break the block under the cursor |
+| Right click | Place the selected block |
+| 1–6 or mouse wheel | Choose a block |
+| G | Flip gravity |
+| P / Esc | Pause |
+| R | Restart |
+| M | Mute |
+
+You have 3 hearts and 6 minutes. Falling out of the world (down into the void, or up past the sky-isle)
+costs a heart and returns you to the surface. Score is star-gems collected plus blocks mined.
+
+## What is in the box
+
+```
+game/index.html         the page and canvas
+game/src/main.js        boot, ?seed= and ?shot= handling
+game/src/world.js       seeded world: quarry, ore, trees, sky-isle, gems
+game/src/player.js      running, jumping and gravity-relative movement
+game/src/physics.js     swept collisions and falling/rising loose grit
+game/src/render.js      sky, blocks, isle, miner, particles, HUD and panels
+game/src/audio.js       oscillator bleeps, no audio files
+game/src/input.js       keyboard and mouse
+game/src/game.js        the run: timer, hearts, gems, score, actions
+screenshots/            PNG captures of the game itself
+```
+
+The game is static: open `game/index.html` through the little server and it runs, with no build step.
