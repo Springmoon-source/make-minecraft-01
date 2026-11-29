@@ -31,7 +31,10 @@ gather all six before the six-minute sun sets.
 | M | Mute |
 
 You have 3 hearts and 6 minutes. Falling out of the world (down into the void, or up past the sky-isle)
-costs a heart and returns you to the surface. Score is star-gems collected plus blocks mined.
+costs a heart and returns you to the surface.
+
+**Scoring:** the score is star-gems collected plus blocks mined, so a patient dig can outscore a fast
+six-gem run.
 
 ## Tips
 
