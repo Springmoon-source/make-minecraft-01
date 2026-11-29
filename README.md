@@ -6,9 +6,9 @@
 
 Skyflip Quarry is a 2D side-view voxel sandbox drawn entirely in canvas JavaScript, with no libraries and no
 network requests. Dig a procedurally generated quarry, build with what you mine, and press **G** to flip
-gravity so you fall upward onto the underside of a floating sky-isle, where the other half of the six
-star-gems are waiting. The quarry below and the isle above are one continuous world flipped end over end;
-gather all six before the six-minute sun sets.
+gravity and land on the underside of a floating sky-isle, where the other half of the six star-gems wait.
+The quarry and the sky island are one continuous world flipped end over end; gather all six before the
+six-minute sun sets.
 
 - **Owner:** Springmoon-source
 - **Repo:** make-minecraft-01
@@ -33,8 +33,11 @@ gather all six before the six-minute sun sets.
 You have 3 hearts and 6 minutes. Falling out of the world (down into the void, or up past the sky-isle)
 costs a heart and returns you to the surface.
 
-**Scoring:** the score is star-gems collected plus blocks mined, so a patient dig can outscore a fast
-six-gem run.
+## Scoring
+
+The score is **star-gems collected plus blocks mined**, so a patient dig can outscore a fast six-gem
+run. The day timer is **6 minutes**; when it runs out the run ends and whatever you have gathered is
+final.
 
 ## Tips
 
