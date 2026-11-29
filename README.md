@@ -7,7 +7,8 @@
 Skyflip Quarry is a 2D side-view voxel sandbox drawn entirely in canvas JavaScript, with no libraries and no
 network requests. Dig a procedurally generated quarry, build with what you mine, and press **G** to flip
 gravity so you fall upward onto the underside of a floating sky-isle, where the other half of the six
-star-gems are waiting. Gather all six before the six-minute sun sets.
+star-gems are waiting. The quarry below and the isle above are one continuous world flipped end over end;
+gather all six before the six-minute sun sets.
 
 - **Owner:** Springmoon-source
 - **Repo:** make-minecraft-01
@@ -32,6 +33,15 @@ star-gems are waiting. Gather all six before the six-minute sun sets.
 You have 3 hearts and 6 minutes. Falling out of the world (down into the void, or up past the sky-isle)
 costs a heart and returns you to the surface. Score is star-gems collected plus blocks mined.
 
+## Tips
+
+- **G is the whole game.** Flipping gravity makes you fall upward, and the only way to reach the
+  sky-isle gems is to ride that flip and land on the underside of the isle. Flip back to come home.
+- **Mine sand from below.** Loose sand falls when you break what holds it up, so dig the support out
+  from underneath and catch the grit instead of dropping it into the void.
+- Sky-isle blocks can be broken too — tunnel through the isle rather than walking its rim.
+- Placing a block under yourself is a free step upward when a wall looks too tall to jump.
+
 ## What is in the box
 
 ```
@@ -47,4 +57,5 @@ game/src/game.js        the run: timer, hearts, gems, score, actions
 screenshots/            PNG captures of the game itself
 ```
 
-The game is static: open `game/index.html` through the little server and it runs, with no build step.
+The game is static: open `game/index.html` through the little server and it runs. There is no build step,
+no dependency install, and no asset download — the whole thing is the source you see in `game/`.
